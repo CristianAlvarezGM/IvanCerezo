@@ -4,17 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, follow">
-  <meta http-equiv="refresh" content="0; url=https://maps.app.goo.gl/y8V33xHUXxSQvqNFA">
   <title>Ubicación | Iván Cerezo Hair Studio</title>
   <script>
-    window.location.replace("https://maps.app.goo.gl/y8V33xHUXxSQvqNFA");
+    const MAP_URL = "https://www.google.com/maps/search/?api=1&query=Iv%C3%A1n+Cerezo+Hair+Studio";
+    window.location.replace(MAP_URL);
   </script>
 </head>
 <body>
   <p>Te estamos redirigiendo a Google Maps…</p>
   <p>
     Si no ocurre automáticamente,
-    <a href="https://maps.app.goo.gl/y8V33xHUXxSQvqNFA">abre la ubicación en Google Maps</a>.
+    <a id="map-link" href="https://www.google.com/maps/search/?api=1&query=Iv%C3%A1n+Cerezo+Hair+Studio">
+      abre la ubicación en Google Maps
+    </a>.
   </p>
 </body>
 </html>
